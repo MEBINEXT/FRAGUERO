@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 6% 10%;           /* Deep Charcoal #18181b */
+    --foreground: 0 0% 100%;            /* White */
+
+    --card: 240 4% 14%;                 /* Slightly lighter */
+    --card-foreground: 0 0% 100%;
+
+    --popover: 240 4% 14%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 51 100% 50%;             /* Golden Yellow #ffd700 */
+    --primary-foreground: 240 6% 10%;
+
+    --secondary: 240 4% 18%;
+    --secondary-foreground: 240 6% 83%;
+
+    --muted: 240 4% 18%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 240 4% 14%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 4% 20%;
+    --input: 240 4% 20%;
+    --ring: 51 100% 50%;
+
+    --radius: 0.25rem;
+
+    --gold: 51 100% 50%;
+
+    --sidebar-background: 240 6% 10%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 51 100% 50%;
+    --sidebar-primary-foreground: 240 6% 10%;
+    --sidebar-accent: 240 4% 18%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 240 4% 20%;
+    --sidebar-ring: 51 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-mono-accent {
+    font-family: 'Space Mono', monospace;
+  }
+
+  .map-dark {
+    filter: invert(90%) hue-rotate(180deg) grayscale(80%) contrast(120%);
+  }
+
+  .text-body {
+    color: hsl(240 5% 83%);
+  }
+}
